@@ -1,0 +1,13 @@
+[package]
+name = "floe"
+version = "0.1.0"
+edition = "2024"
+description = "A vector and hybrid search engine on object storage, written in Rust. Work in progress; built as a 6-month learning project."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/ankushtalwar/floe"
+readme = "README.md"
+keywords = ["search", "vector", "hnsw", "object-storage", "hybrid-search"]
+categories = ["database-implementations", "algorithms"]
+publish = false
+
+[dependencies]
